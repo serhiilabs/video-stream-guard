@@ -1,0 +1,12 @@
+vendor/
+composer.lock
+node_modules/
+.git/
+.env
+storage/app/videos/
+storage/app/source/*.mp4
+storage/logs/
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+.phpunit.result.cache
